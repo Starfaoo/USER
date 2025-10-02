@@ -1,0 +1,17 @@
+REGEDIT
+; This .REG file may be used by your SETUP program.
+;   If a SETUP program is not available, the entries below will be
+;   registered in your InitInstance automatically with a call to
+;   CWinApp::RegisterShellFileTypes and COleObjectFactory::UpdateRegistryAll.
+
+
+HKEY_CLASSES_ROOT\CPEG5.Application = CPEG5 Application
+
+
+HKEY_CLASSES_ROOT\CPEG5.Application\CLSID = {7d20c96b-7257-4ef3-8d24-2d32755d74d9}
+
+HKEY_CLASSES_ROOT\CLSID\{7d20c96b-7257-4ef3-8d24-2d32755d74d9} = CPEG5 Application
+HKEY_CLASSES_ROOT\CLSID\{7d20c96b-7257-4ef3-8d24-2d32755d74d9}\ProgId = CPEG5.Application
+
+
+HKEY_CLASSES_ROOT\CLSID\{7d20c96b-7257-4ef3-8d24-2d32755d74d9}\LocalServer32 = CPEG5.EXE

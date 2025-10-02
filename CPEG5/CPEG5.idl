@@ -1,0 +1,29 @@
+// CPEG5.idl : type library source for CPEG5.exe
+
+// This file will be processed by the MIDL compiler to produce the
+// type library (CPEG5.tlb).
+
+[ uuid(629313a0-de31-4682-9755-554a6080950e), version(1.0) ]
+library CPEG5
+{
+	importlib("stdole32.tlb");
+	importlib("stdole2.tlb");
+
+	//  Primary dispatch interface for CCPEG5Doc
+
+	[ uuid(4d9ef9c2-ec2f-4d53-bc52-1e8ea21afda4) ]
+	dispinterface ICPEG5
+	{
+		properties:
+
+		methods:
+	};
+
+	//  Class information for CCPEG5Doc
+
+	[ uuid(7d20c96b-7257-4ef3-8d24-2d32755d74d9) ]
+	coclass CPEG5
+	{
+		[default] dispinterface ICPEG5;
+	};
+};
